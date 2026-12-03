@@ -96,6 +96,7 @@ See the [survey notes](docs/survey-notes.md) for the full taxonomy, methodology,
 
 # 📚 Related Survey Papers
 
+- (IEEE IoT-J 2026) SAFE-T: A Survey and Framework for Trustworthy Healthcare AI Agents in the Internet of Medical Things [[Paper]](https://doi.org/10.1109/JIOT.2026.3756010) [[Project]](https://github.com/Yangxinyee/awesome-trustworthy-healthcare-agents)
 - (arXiv 2025) A Survey of LLM-based Agents in Medicine: How far are we from Baymax? [[Paper]](https://arxiv.org/abs/2502.11211)
 - Related reading lists: [Awesome-AI-Agents-for-Healthcare](https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare) · [Awesome-Multimodal-in-Medical-Imaging](https://github.com/richard-peng-xia/awesome-multimodal-in-medical-imaging)
 
