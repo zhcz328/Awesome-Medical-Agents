@@ -358,6 +358,7 @@ The levels describe the evaluation setting, from isolated capabilities to intera
 | **FHIR MCP Server** | FHIR-compliant MCP server with CRUD operations and LOINC integration | [💻 GitHub](https://github.com/wso2/fhir-mcp-server) | — |
 | **Google Cloud Healthcare API MCP** | MCP server for Google Cloud Healthcare API FHIR resources and medical research APIs | [💻 GitHub](https://github.com/Kartha-AI/google-cloud-healthcare-api-mcp) | — |
 | **AWS HealthLake MCP Server** | AWS HealthLake FHIR operations exposed for agent workflows | [📖 Docs](https://awslabs.github.io/mcp/servers/healthlake-mcp-server) | — |
+| **Health Vietnam** | 5 clinical & nutrition Agent Skills (`SKILL.md`), zero-auth Remote Streamable HTTP MCP (`https://healthvietnam.com/mcp`) for 8-language medical search & 13 WHO Asia-Pacific calculators, 16 free web calculators, and 15-language health directory | [💻 GitHub](https://github.com/healthvietnam/healthvietnam.com) | — |
 
 # 🚀 Applications
 
