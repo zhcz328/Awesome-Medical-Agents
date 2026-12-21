@@ -161,6 +161,7 @@ Papers are grouped by their role in the agent pipeline. `Code`, `Data`, `Model`,
 - (arXiv 2025) MedAgentAudit: Auditing Collaborative Failure Modes in Medical Multi-Agent Systems [[Paper]](https://arxiv.org/abs/2510.10185) [[Code]](https://github.com/MedX-PKU/MedAgentAudit)
 - (arXiv 2026) CareGuardAI: Context-Aware Multi-Agent Guardrails for Clinical Safety and Hallucination Mitigation [[Paper]](https://arxiv.org/abs/2604.26959)
 - (arXiv 2026) CuraView: Multi-Agent Hallucination Detection with GraphRAG-Enhanced Knowledge Verification [[Paper]](https://arxiv.org/abs/2605.03476)
+- (arXiv 2026) MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning [[Paper]](https://arxiv.org/abs/2608.14015)
 
 ### Environment Scaling and Self-Improvement
 
