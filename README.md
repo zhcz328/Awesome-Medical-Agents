@@ -314,6 +314,7 @@ The levels describe the evaluation setting, from isolated capabilities to intera
 | **HealthAgentBench** | Healthcare agent workflows | Multimodal | Microsoft · Agentic healthcare tasks across patient-journey environments | [💻 GitHub](https://github.com/microsoft/HealthAgentBench) · [🌐 Project](https://microsoft.github.io/HealthAgentBench) | [[Paper]](https://arxiv.org/abs/2606.31179) |
 | **EHR-Complex** | Clinical database reasoning | Text / Tables | Interactive clinical database reasoning on MIMIC-IV | — | [[Paper]](https://arxiv.org/abs/2606.23301) |
 | **ClinicalLab** | Clinical evaluation | Text | Multidepartmental clinical benchmark | [💻 GitHub](https://github.com/WeixiangYAN/ClinicalLab) | [[Paper]](https://arxiv.org/abs/2406.13890) |
+| **AMEGA** | Clinical evaluation | Text | Guideline-adherence evaluation across 24 diagnostic scenarios in 13 specialties | [💻 GitHub](https://github.com/DATEXIS/AMEGA-benchmark) | [[Paper]](https://www.nature.com/articles/s41746-024-01356-6) |
 | **MedChain** | Clinical workflows | Multimodal | Sequential clinical workflow benchmark | [💻 GitHub](https://github.com/ljwztc/MedChain) | [[Paper]](https://arxiv.org/abs/2412.01605) |
 | **CP-Env** | Clinical pathway simulation | Text | Clinical pathways in a controllable hospital environment | [💻 GitHub](https://github.com/SPIRAL-MED/CP_ENV) | [[Paper]](https://arxiv.org/abs/2512.10206) |
 | **MedHELM** | Clinical evaluation | Text | Holistic medical LLM evaluation | [💻 GitHub](https://github.com/stanford-crfm/helm) | [[Paper]](https://arxiv.org/abs/2505.23802) |
