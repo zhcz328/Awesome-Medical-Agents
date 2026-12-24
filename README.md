@@ -372,6 +372,7 @@ The levels describe the evaluation setting, from isolated capabilities to intera
 
 | Application | Domain | Environment | Agent Mechanism | Core Technology | Evaluation Focus | Link | Paper |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| **BayesPath** | Pathology | — | — | WSI, Bayesian belief | Reliability-Aware Bayesian Reasoning for Whole-Slide Pathology Agents | [💻 GitHub](https://github.com/bryanwong17/BayesPath) | [[Paper]](https://arxiv.org/abs/2611.33935) |
 | **MedOpenClaw** | Radiology | — | — | 3D Slicer, audit | Auditable VLM Agent for 3D Slicer | — | [[Paper]](https://arxiv.org/abs/2603.24649) |
 | **MARCH** | Radiology | — | — | CT, report generation | Multi-Agent Radiology Clinical Hierarchy for CT Report Generation | — | [[Paper]](https://arxiv.org/abs/2604.16175) |
 | **RadAgent** | Radiology | — | — | Workflow, CT | Autonomous Radiology Workflow Management | [💻 GitHub](https://github.com/eth-medical-ai-lab/rad-agent) | [[Paper]](https://arxiv.org/abs/2604.15231) |
@@ -384,7 +385,6 @@ The levels describe the evaluation setting, from isolated capabilities to intera
 | **CXR-Agent** | Radiology | — | — | CXR, reporting | Automated Chest Radiograph Interpretation | [💻 GitHub](https://github.com/laojiahuo2003/CXRAgent) | [[Paper]](https://arxiv.org/abs/2510.21324) |
 | **RadFabric** | Radiology | — | — | CXR, reasoning | Agentic AI System with Reasoning Capability for Radiology | [🌐 Project](https://yidong11.github.io/Towards-Multi-Modal-Agentic-AI-System-for-Chest-X-Ray/) | [[Paper]](https://arxiv.org/abs/2506.14142) |
 | **PathAgent** | Pathology | — | — | WSI, navigation | Navigator-Perceptor-Executor Loop for Whole-Slide Images | [💻 GitHub](https://github.com/G14nTDo4/PathAgent) | [[Paper]](https://arxiv.org/abs/2511.17052) |
-| **BayesPath** | Pathology | — | — | WSI, Bayesian belief | Reliability-Aware Bayesian Reasoning for Whole-Slide Pathology Agents | [💻 GitHub](https://github.com/bryanwong17/BayesPath) | [[Paper]](https://arxiv.org/abs/2611.33935) |
 | **PathFinder** | Pathology | — | — | WSI, multi-agent | Interactive Multiagent Whole-Slide Image Search | — | [[Paper]](https://arxiv.org/abs/2502.08916) |
 | **WSI-Agents** | Pathology | — | — | WSI, collaboration | Collaborative Multiagent WSI Analysis | [💻 GitHub](https://github.com/CVI-SZU/WSI-Agents) | [[Paper]](https://arxiv.org/abs/2507.14680) |
 | **TissueLab** | Pathology | — | — | Environment, tissue | Agentic Tissue Analysis Environment | [💻 GitHub](https://github.com/zhihuanglab/TissueLab-SDK) | [[Paper]](https://arxiv.org/abs/2509.20279) |
